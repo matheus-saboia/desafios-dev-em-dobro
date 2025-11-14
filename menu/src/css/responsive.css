@@ -1,0 +1,24 @@
+@media(max-width: 720px){
+    .header {
+        flex-direction: column;
+    }
+
+    .logo h1{
+        font-size: 55px;
+        padding: 15px;
+    }
+
+    .menu{
+        flex-direction: column;
+        margin-top: 50px;
+    }
+
+    .menu li{
+        padding: 15px 0px
+    }
+
+    .menu li a{
+        font-size: 35px;
+        padding: 15px 30px;
+    }
+}
